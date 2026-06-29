@@ -1,2 +1,0 @@
-/usr/bin/ar qc libscan_master_lib.a CMakeFiles/scan_master_lib.dir/src/document.cpp.o CMakeFiles/scan_master_lib.dir/src/pipeline.cpp.o CMakeFiles/scan_master_lib.dir/src/vendor_config.cpp.o CMakeFiles/scan_master_lib.dir/src/vendor_detector.cpp.o CMakeFiles/scan_master_lib.dir/src/invoice_extractor.cpp.o CMakeFiles/scan_master_lib.dir/src/file_namer.cpp.o CMakeFiles/scan_master_lib.dir/src/context_learner.cpp.o CMakeFiles/scan_master_lib.dir/src/utils.cpp.o
-/usr/bin/ranlib libscan_master_lib.a

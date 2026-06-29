@@ -1,7 +1,0 @@
-{
-	"InstallScripts" : 
-	[
-		"/home/brendenb/breezy-dotfiles/config/scripts/scan-master-cpp/build/cmake_install.cmake"
-	],
-	"Parallel" : false
-}

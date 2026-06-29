@@ -1,1 +1,0 @@
-/usr/bin/c++ -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/scan-learn.dir/link.d "CMakeFiles/scan-learn.dir/src/main_learn.cpp.o" -o scan-learn  libscan_master_lib.a

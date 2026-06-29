@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/scan-invoice.dir/link.d "CMakeFiles/scan-invoice.dir/src/main_invoice.cpp.o" -o scan-invoice  libscan_master_lib.a
